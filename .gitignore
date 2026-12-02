@@ -1,0 +1,9 @@
+node_modules/
+pc-app/node_modules/
+server/node_modules/
+shop-dashboard/node_modules/
+server/uploads/
+server/print_system.db
+server/print_system.db-journal
+pc-app/temp_jobs/
+.env
